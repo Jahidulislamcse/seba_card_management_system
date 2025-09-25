@@ -11,9 +11,7 @@ vendor/
 /storage/pail
 
 # Ignore environment files
-.env
 .env.backup
-.env.production
 
 # PHPUnit and PHP-related cache files
 .phpactor.json
@@ -33,7 +31,6 @@ yarn-error.log
 .fleet/
 .idea/
 .nova/
-.vscode/
 .zed/
 
 # Logs and debug files
@@ -79,3 +76,4 @@ web_modules/
 .yarn/cache
 .yarn/unplugged
 .pnp.*
+config.bat
